@@ -1,0 +1,29 @@
+name: release
+
+on:
+  release:
+    types: [created]
+
+jobs:
+  release:
+    needs: [checks]
+    environment: production
+    permissions:
+      contents: read
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: '.node-version'
+          registry-url: https://registry.npmjs.org/
+          package-manager-cache: false
+      - run: pn install --frozen-lockfile
+      - run: pn pack
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$GITHUB_REF_NAME" *.tar.gz
+
+  checks:
+    uses: ./.github/workflows/checks.yml
