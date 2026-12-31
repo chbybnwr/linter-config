@@ -1,0 +1,35 @@
+name: checks
+
+on:
+  workflow_call:
+
+jobs:
+  checks:
+    name: ${{ matrix.name }}
+    permissions:
+      contents: read
+    runs-on: ubuntu-26.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: extract
+            command: pn run extract
+          - name: build
+            command: pn run build
+          - name: test
+            command: pnx playwright install --with-deps && pn run test
+          - name: type-check
+            command: pn run type-check
+          - name: lint
+            command: pn run lint
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+        with:
+          cache: true
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - run: pn install --frozen-lockfile
+      - run: ${{ matrix.command }}
