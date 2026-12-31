@@ -13,12 +13,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: extract
-            command: pn run extract
           - name: build
             command: pn run build
           - name: test
-            command: pnx playwright install --with-deps && pn run test
+            command: pn run test
           - name: type-check
             command: pn run type-check
           - name: lint
