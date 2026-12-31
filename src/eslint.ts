@@ -127,6 +127,12 @@ async function eslintConfig(options: {
     },
 
     {
+      name: 'oxlint',
+      files,
+      extends: [await oxlint.buildFromConfigFile(options.oxlint.config)],
+    },
+
+    {
       name: 'json',
       files: ['**/*.json'],
       plugins: { json },
@@ -143,12 +149,6 @@ async function eslintConfig(options: {
     },
 
     prettier,
-
-    {
-      name: 'oxlint',
-      files,
-      extends: [await oxlint.buildFromConfigFile(options.oxlint.config)],
-    },
   ])
 }
 
