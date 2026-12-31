@@ -23,7 +23,7 @@ jobs:
       - run: pn pack
       - env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload "$GITHUB_REF_NAME" *.tar.gz
+        run: gh release upload "$GITHUB_REF_NAME" *.tgz
 
   checks:
     uses: ./.github/workflows/checks.yml
