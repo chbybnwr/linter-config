@@ -237,9 +237,6 @@ importers:
         specifier: ^8.79.0
         version: 8.79.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2)
     devDependencies:
-      '@chbybnwr/tsconfig':
-        specifier: github:chbybnwr/tsconfig#v0.1.1
-        version: https://codeload.github.com/chbybnwr/tsconfig/tar.gz/642e42bd201c9b071761b39f1b559c0a1c765b5e
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
@@ -252,6 +249,9 @@ importers:
       prettier:
         specifier: ^3.10.3
         version: 3.10.3
+      tsconfig:
+        specifier: github:chbybnwr/tsconfig#v0.1.1
+        version: '@chbybnwr/tsconfig@https://codeload.github.com/chbybnwr/tsconfig/tar.gz/642e42bd201c9b071761b39f1b559c0a1c765b5e'
       tsdown:
         specifier: ~0.23.13
         version: 0.23.13(@typescript/typescript6@6.0.2)(tsrs@7.1.0)

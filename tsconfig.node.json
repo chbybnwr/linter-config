@@ -1,8 +1,5 @@
 {
-  "extends": [
-    "@chbybnwr/tsconfig/tsconfig.base.json",
-    "@chbybnwr/tsconfig/tsconfig.node24.json"
-  ],
+  "extends": ["tsconfig/tsconfig.base.json", "tsconfig/tsconfig.node24.json"],
 
   "include": ["./*"],
 
