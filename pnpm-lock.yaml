@@ -246,6 +246,9 @@ importers:
       cspell:
         specifier: ^10.7.0
         version: 10.7.0
+      linter-config:
+        specifier: https://github.com/chbybnwr/linter-config/releases/download/v0.1.0/linter-config-0.1.0.tgz
+        version: https://github.com/chbybnwr/linter-config/releases/download/v0.1.0/linter-config-0.1.0.tgz(@typescript-eslint/eslint-plugin@8.79.0(@typescript-eslint/parser@8.79.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript-eslint/parser@8.79.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript-eslint/utils@8.79.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript/typescript6@6.0.2)(eslint@10.17.0)(oxlint@1.100.0)(tsrs@7.1.0)(typescript@7.1.2)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)(yaml@2.9.1)))
       prettier:
         specifier: ^3.10.3
         version: 3.10.3
@@ -1953,6 +1956,13 @@ packages:
   lightningcss@1.33.0:
     resolution: {integrity: sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==}
     engines: {node: '>= 12.0.0'}
+
+  linter-config@https://github.com/chbybnwr/linter-config/releases/download/v0.1.0/linter-config-0.1.0.tgz:
+    resolution: {integrity: sha512-D541eXpeuR7jNOhXCJ49WUPwtzvXF7LJ5fxb0meBuDCO2o74gT4wAypOEQFFcpsJRV9uU7UMP4W3kUNYwkSFpQ==, tarball: https://github.com/chbybnwr/linter-config/releases/download/v0.1.0/linter-config-0.1.0.tgz}
+    version: 0.1.0
+    peerDependencies:
+      eslint: ^10.17.0
+      oxlint: ^1.100.0
 
   locate-path@6.0.0:
     resolution: {integrity: sha512-iPZK6eYjbxRu3uB4/WZ3EsEIMJFMqAoopl3R+zuq0UjcAm/MO6KCweDgPfP3elTztoKP3KtnVHxTn2NHBSDVUw==}
@@ -3945,6 +3955,37 @@ snapshots:
       lightningcss-linux-x64-musl: 1.33.0
       lightningcss-win32-arm64-msvc: 1.33.0
       lightningcss-win32-x64-msvc: 1.33.0
+
+  linter-config@https://github.com/chbybnwr/linter-config/releases/download/v0.1.0/linter-config-0.1.0.tgz(@typescript-eslint/eslint-plugin@8.79.0(@typescript-eslint/parser@8.79.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript-eslint/parser@8.79.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript-eslint/utils@8.79.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript/typescript6@6.0.2)(eslint@10.17.0)(oxlint@1.100.0)(tsrs@7.1.0)(typescript@7.1.2)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)(yaml@2.9.1))):
+    dependencies:
+      '@eslint/js': 10.0.1(eslint@10.17.0)
+      '@eslint/json': 2.1.2
+      '@eslint/markdown': 9.1.0
+      '@stylistic/eslint-plugin': 6.1.2(eslint@10.17.0)(oxlint@1.100.0)
+      '@txe/eslint-plugin-x': 0.2.1(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2)
+      '@vitest/eslint-plugin': 1.6.30(@typescript-eslint/eslint-plugin@8.79.0(@typescript-eslint/parser@8.79.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)(yaml@2.9.1)))
+      eslint: 10.17.0
+      eslint-config-prettier: 10.2.0(eslint@10.17.0)
+      eslint-import-resolver-typescript: 4.4.6(@typescript-eslint/utils@8.79.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(eslint-plugin-import-x@4.20.5(@typescript-eslint/parser@8.79.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript-eslint/utils@8.79.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(eslint@10.17.0))(eslint@10.17.0)
+      eslint-plugin-import-x: 4.20.5(@typescript-eslint/parser@8.79.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript-eslint/utils@8.79.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(eslint@10.17.0)
+      eslint-plugin-n: 18.6.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)
+      eslint-plugin-oxlint: 1.100.0(oxlint@1.100.0)
+      eslint-plugin-unicorn: 81.0.2(@typescript/typescript6@6.0.2)(eslint@10.17.0)
+      globals: 17.15.1
+      oxlint: 1.100.0
+      typescript-eslint: 8.79.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2)
+    transitivePeerDependencies:
+      - '@typescript-eslint/eslint-plugin'
+      - '@typescript-eslint/parser'
+      - '@typescript-eslint/utils'
+      - '@typescript/native'
+      - eslint-import-resolver-node
+      - eslint-plugin-import
+      - supports-color
+      - ts-declaration-location
+      - tsrs
+      - typescript
+      - vitest
 
   locate-path@6.0.0:
     dependencies:

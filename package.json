@@ -51,11 +51,12 @@
     "typescript-eslint": "^8.79.0"
   },
   "devDependencies": {
-    "tsconfig": "github:chbybnwr/tsconfig#v0.1.1",
     "@types/node": "^26.6.12",
     "@typescript/native": "npm:typescript@^7.1.2",
     "cspell": "^10.7.0",
+    "linter-config": "https://github.com/chbybnwr/linter-config/releases/download/v0.1.0/linter-config-0.1.0.tgz",
     "prettier": "^3.10.3",
+    "tsconfig": "github:chbybnwr/tsconfig#v0.1.1",
     "tsdown": "~0.23.13",
     "tsrs": "^7.1.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
