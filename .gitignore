@@ -12,6 +12,7 @@
 !/oxlint.config.js
 !/package.json
 !/pnpm-lock.yaml
+!/pnpm-workspace.yaml
 !/prettier.config.js
 !/tsconfig.build.json
 !/tsconfig.json
