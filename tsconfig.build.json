@@ -1,0 +1,23 @@
+{
+  "extends": [
+    "@chbybnwr/tsconfig/tsconfig.base.json",
+    "@chbybnwr/tsconfig/tsconfig.node24.json",
+    "@chbybnwr/tsconfig/tsconfig.library.json",
+    "@chbybnwr/tsconfig/tsconfig.bundled.json"
+  ],
+  "include": ["src/**/*"],
+  "exclude": ["src/**/*.spec*.*"],
+
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.build.tsbuildinfo",
+
+    "rootDir": "./src/",
+    "noEmit": true,
+
+    "paths": {
+      "#/*": ["./src/*"]
+    },
+
+    "types": ["node"]
+  }
+}
